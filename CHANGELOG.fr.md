@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=a628371b9995f5538acfa0f54077b07c07547db14cf98224b50c523aa4483796 -->
+<!-- phil-dev source-sha256=3922aa25da9939ed2aebacafec7b82cc9c4f3ade71f0f62c42fbb1347cf521a4 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -7,7 +7,13 @@ Tous les changements notables de `phil/peer-review` seront consignés dans ce fi
 
 Les mises à jour devraient suivre les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
 
-## 0.1.0-alpha - 2026-11-28
+## 0.1.1-alpha - 2026-12-22
+
+### Modifié
+
+- Exige `phil/proposal-review` 0.2, la version mineure publiée le 2026-12-18, et aucune plus ancienne.
+
+## 0.1.0-alpha - 2026-11-29
 
 ### Ajouté
 
